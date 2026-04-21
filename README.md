@@ -118,6 +118,10 @@ cfb-prediction-model/
 └── data/                             # Not committed — populate from sources above
 ```
 
+## Methodology
+
+For a detailed technical breakdown of the modeling approach — including the talent baseline, regression-to-mean logic, Elo formulas, and key calibration parameters — see [METHODOLOGY.md](METHODOLOGY.md).
+
 ## What I Learned / Future Work
 
 The confidence calibration analysis in `cfb_matchup_model.ipynb` was the most practically useful thing I built here. Finding that high-confidence predictions actually deliver proportionally higher accuracy confirms the model is learning real signal rather than overfit noise — and it directly informs how to use the predictions (only bet or publish picks when the model is confident).
