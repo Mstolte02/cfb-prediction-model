@@ -1,0 +1,25 @@
+# Data processing
+pandas
+numpy
+
+# Machine learning
+scikit-learn
+scipy
+statsmodels
+
+# AutoML (large install ~500MB — only needed for cfb_playoff_predictions2025.ipynb)
+pycaret
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook utilities
+ipywidgets
+
+# Image handling (team logos)
+Pillow
+requests
+
+# Note: versions are not pinned. Developed with Python 3.11 and scikit-learn 1.x.
+# pycaret requires Python 3.8–3.11; check compatibility before installing.
